@@ -17,7 +17,7 @@ type Props = {
 export default function HomeScreen({ navigation }: Props) {
     return (
         <SafeAreaView style={styles.container}>
-            <StatusBar barStyle="light-content" backgroundColor="#79059C" />
+            <StatusBar barStyle="light-content" backgroundColor="#bd9421" />
             <View style={styles.content}>
                 <Text style={styles.titulo}>Sistema de Consultas</Text>
                 <Text style={styles.subtitulo}>Como deseja acessar?</Text>
@@ -98,7 +98,7 @@ const styles = StyleSheet.create({
     botaoTitulo: {
         fontSize: 20,
         fontWeight: "bold",
-        color: "#79059C",
+        color: "#bd9421",
         marginBottom: 4,
     },
     botaoDescricao: {
