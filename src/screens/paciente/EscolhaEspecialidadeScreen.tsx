@@ -12,6 +12,7 @@ import { RouteProp } from "@react-navigation/native";
 import { RootStackParamList } from "../../navigation/types";
 import { listarEspecialidades } from "../../services/especialidadeService";
 import { Especialidade } from "../../types/especialidades";
+import { styles } from "../../styles/escolhaEspecialidade.styles";
 
 type Props = {
     navigation: NativeStackNavigationProp<
@@ -78,32 +79,3 @@ export default function EscolhaEspecialidadeScreen({
         </View>
     );
 }
-
-const styles = StyleSheet.create({
-    container: { flex: 1, backgroundColor: "#bd9421" },
-    listContent: { padding: 20, paddingBottom: 40 },
-    titulo: {
-        fontSize: 18,
-        fontWeight: "bold",
-        color: "#fff",
-        marginBottom: 16,
-    },
-    card: {
-        backgroundColor: "#fff",
-        borderRadius: 12,
-        padding: 18,
-        marginBottom: 10,
-        flexDirection: "row",
-        alignItems: "center",
-        justifyContent: "space-between",
-    },
-    cardNome: {
-        fontSize: 16,
-        fontWeight: "600",
-        color: "#333",
-        flex: 1,
-    },
-    cardSeta: { fontSize: 18, color: "#bd9421" },
-    vazio: { color: "#fff", textAlign: "center", marginTop: 40, fontSize: 14 },
-});
-
